@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FileSure | Company Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">F</span>
+            <span>FileSure</span>
+        </div>
+
+        <p class="menu-title">WORKSPACE</p>
+
+        <nav>
+            <a href="#overview" class="nav-link active">▦ Overview</a>
+            <a href="#financials" class="nav-link">▤ Financials</a>
+            <a href="#timeline" class="nav-link">◷ Timeline</a>
+            <a href="#insights" class="nav-link">⚠ Insights</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <span>COMPANY INTELLIGENCE</span>
+            <p>Powered by FileSure AI</p>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">Workspace / Companies / Overview</p>
+                <h2>Company Intelligence</h2>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Live Data
+            </div>
+        </header>
+
+        <!-- COMPANY OVERVIEW -->
+        <section id="overview">
+
+            <div class="company-header">
+
+                <div>
+                    <p class="eyebrow">COMPANY PROFILE</p>
+
+                    <h1 id="companyName">
+                        Loading company...
+                    </h1>
+
+                    <p class="company-description">
+                        Corporate financial and filing intelligence
+                    </p>
+
+                    <div class="company-tags">
+                        <span>Private Limited</span>
+                        <span>Incorporated 2016</span>
+                        <span>India</span>
+                    </div>
+                </div>
+
+                <div class="company-symbol">TP</div>
+
+            </div>
+
+            <!-- KPI CARDS -->
+            <div class="section-heading">
+                <h2>Financial Overview</h2>
+                <span>Latest financial year: 2024–25</span>
+            </div>
+
+            <div class="kpi-grid">
+
+                <div class="kpi-card">
+                    <p>Total Revenue</p>
+                    <h2 id="revenue">Loading...</h2>
+                    <span>FY 2024–25</span>
+                </div>
+
+                <div class="kpi-card">
+                    <p>Net Profit</p>
+                    <h2 id="profit">Loading...</h2>
+                    <span>FY 2024–25</span>
+                </div>
+
+                <div class="kpi-card">
+                    <p>Profit Margin</p>
+                    <h2 id="margin">Loading...</h2>
+                    <span>Profit / Revenue</span>
+                </div>
+
+                <div class="kpi-card">
+                    <p>Total Filings</p>
+                    <h2 id="filings">Loading...</h2>
+                    <span>Records received</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FINANCIAL CHARTS -->
+        <section id="financials">
+
+            <div class="section-heading">
+                <h2>Financial Performance</h2>
+                <span>Values in INR Lakhs</span>
+            </div>
+
+            <div class="chart-card">
+                <h3>Revenue & Profit Trends</h3>
+
+                <div class="chart-container">
+                    <canvas id="financialChart"></canvas>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- COMPANY TIMELINE -->
+        <section id="timeline">
+
+            <div class="section-heading">
+                <h2>Company Timeline</h2>
+                <span>Important corporate events</span>
+            </div>
+
+            <div id="timelineContainer" class="timeline">
+                Loading timeline...
+            </div>
+
+        </section>
+
+        <!-- INSIGHTS -->
+        <section id="insights">
+
+            <div class="section-heading">
+                <h2>Data Quality & Insights</h2>
+                <span>Automated checks</span>
+            </div>
+
+            <div id="insightsContainer" class="insights-grid">
+                Analyzing company records...
+            </div>
+
+        </section>
+
+        <footer>
+            <p>FileSure Company Intelligence Platform</p>
+            <p>Demonstration data — fictional company</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
